@@ -6,12 +6,12 @@ window.PRODUCT_VISUALS = {
   },
   "p02-workbuddy": {
     "icon": "assets/product-icons/p02-workbuddy.svg",
-    "source": "https://assets.workbuddy.cn/web/workbuddy/8e036eb06f87c6b08437546b3cbd58e60af45b10/assets/logo.svg",
+    "source": "https://assets.workbuddy.cn/web/workbuddy/7b25e1f24385a28a7c133de175ff1dc2bc6b455e/assets/logo.svg",
     "status": "collected"
   },
   "p03-ai": {
-    "icon": "assets/product-icons/p03-ai.svg",
-    "source": "https://chat.stepfun.com/svg/favicon.svg",
+    "icon": "assets/product-icons/p03-ai.png",
+    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fwww.stepfun.com%2Fchats%2Fnew&sz=128",
     "status": "collected"
   },
   "p04-minimax-agent-minimax": {
@@ -61,7 +61,7 @@ window.PRODUCT_VISUALS = {
   },
   "p12-codex-open-ai": {
     "icon": "assets/product-icons/p12-codex-open-ai.png",
-    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fopenai.com%2Fcodex%2F&sz=128",
+    "source": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
     "status": "collected"
   },
   "p14-qclaw": {
@@ -171,7 +171,7 @@ window.PRODUCT_VISUALS = {
   },
   "p40-loomy": {
     "icon": "assets/product-icons/p40-loomy.png",
-    "source": "https://loomy.xunfei.cn/icon.png?5f7e7b8be5d4c76b",
+    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Floomy.xunfei.cn%2F&sz=128",
     "status": "collected"
   },
   "p31-gemini-spark-google": {
@@ -231,7 +231,7 @@ window.PRODUCT_VISUALS = {
   },
   "p47-openai-dots": {
     "icon": "assets/product-icons/p47-openai-dots.png",
-    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fopenai.com%2Findex%2Fintroducing-dots%2F&sz=128",
+    "source": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
     "status": "collected"
   },
   "p48-cue": {
@@ -241,7 +241,7 @@ window.PRODUCT_VISUALS = {
   },
   "p49-grok-team-bots": {
     "icon": "assets/product-icons/p49-grok-team-bots.png",
-    "source": "https://x.ai/apple-icon.png?apple-icon.167itqrsbgzm4.png?dpl=cce67e653c7727cb68a5145c5338afdb9fb3cfc5",
+    "source": "https://x.ai/apple-icon.png?apple-icon.167itqrsbgzm4.png?dpl=8348db23b9632ff4e174557b5808f78abe477cb3",
     "status": "collected"
   },
   "p50-wanyouwujie": {

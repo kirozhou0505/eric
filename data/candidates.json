@@ -144,6 +144,27 @@
     "reviewReason": "人工审核：Qoder Cloud Agents 是明确的云端 Agent 产品/能力体系，已补入产品库与重大动态"
   },
   {
+    "id": "p02-workbuddy-e85cbadc",
+    "productSlug": "p02-workbuddy",
+    "productName": "WorkBuddy（腾讯）",
+    "title": "腾讯 AI 桌面智能体工作台 WorkBuddy 上线电脑操控能力",
+    "sourceUrl": "https://mp.weixin.qq.com/s/9lAJiEkOWDqfGtfhvYt4bw",
+    "sourceLabel": "AI工具集 / 腾讯WorkBuddy",
+    "sourceType": "media",
+    "discoverySource": "AI工具集",
+    "publishedAt": "2026-11-23T00:00:00.000Z",
+    "discoveredAt": "2026-11-23T10:42:05.547Z",
+    "score": 9,
+    "reasons": [
+      "关键能力变化 +4",
+      "商业或开放范围变化 +3",
+      "明确事件词 +2"
+    ],
+    "status": "accepted_auto",
+    "reviewedAt": "2026-11-23",
+    "reviewReason": "自动审核：可信媒体、产品关联明确且属于重大变化"
+  },
+  {
     "id": "p02-workbuddy-4bb97468",
     "productSlug": "p02-workbuddy",
     "productName": "WorkBuddy（腾讯）",

@@ -1,5 +1,44 @@
 [
   {
+    "id": "new-product-2ecdfc07",
+    "title": "国内首个！蚂蚁阿福医生版上线“循证金标准”UpToDate ，打造全场景医生AI工作台 - Sohu",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0JFVHU3YjZiQ3VyY21URDJFTWE0bVBkQjNKMjJYOVR5QlRIcEJJLW0zZV93RnNtTi1uZ3RhRHN4emJqVFdNcHR5bGJBRFV4SG5XUmdaNU91R2NPcnBGd1JCN001WFpUU3EzeEM2WGRlRERadmI2NTdhb1BFVDR5VzRVQzZ2aHdjX2JyWg?oc=5",
+    "sourceLabel": "Sohu",
+    "sourceType": "media",
+    "publishedAt": "2026-11-22T08:58:29.000Z",
+    "discoveredAt": "2026-11-23T10:40:02.700Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-11-23",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-a0dac344",
+    "title": "谷歌发布 Gemini 4 Neon，速度飙升 3 倍还支持百万上下文",
+    "sourceUrl": "https://news.aibase.com/zh/news/32396",
+    "sourceLabel": "AIbase基地",
+    "sourceType": "media",
+    "discoverySource": "AIBase",
+    "publishedAt": "2026-11-19T01:13:42.000Z",
+    "discoveredAt": "2026-11-23T10:42:05.539Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-11-23",
+    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
+  },
+  {
     "id": "new-product-330ac21d",
     "title": "谷歌重磅发布 Gemini 4 Hydrogen：主打高速编程与智能体任务，性能实现跨越式升级",
     "sourceUrl": "https://news.aibase.com/zh/news/32298",
@@ -1938,220 +1977,5 @@
     "score": 5,
     "reviewedAt": "2026-09-21",
     "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
-  },
-  {
-    "id": "new-product-4cce415e",
-    "title": "Meta 发布 Muse for Mac，个人智能体可直接在电脑上执行任务",
-    "sourceUrl": "https://x.com/AIatMeta/status/2100714755568644409",
-    "sourceLabel": "X：AI at Meta (@AIatMeta)",
-    "sourceType": "media",
-    "publishedAt": "2026-09-17T22:33:21.000Z",
-    "discoveredAt": "2026-09-21T07:55:45.548Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-21",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-3291f39",
-    "title": "​Anthropic大动作：将Chat与Cowork合并，推出Docs与Slides全新功能",
-    "sourceUrl": "https://news.aibase.com/zh/news/31134",
-    "sourceLabel": "AIbase基地",
-    "sourceType": "media",
-    "discoverySource": "AIBase",
-    "publishedAt": "2026-09-17T08:05:39.000Z",
-    "discoveredAt": "2026-09-21T07:56:36.723Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-21",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-6825c874",
-    "title": "OpenAI 推出 ChatGPT Ads 新功能：Sponsored Agents 测试并集成 HubSpot 与 Shopify",
-    "sourceUrl": "https://openai.com/index/reimagining-advertising-with-ai",
-    "sourceLabel": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
-    "sourceType": "media",
-    "publishedAt": "2026-09-16T13:00:00.000Z",
-    "discoveredAt": "2026-09-21T07:55:45.548Z",
-    "status": "accepted_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-21",
-    "reviewReason": "自动审核：官方一手信源确认新 Agent 产品或独立入口"
-  },
-  {
-    "id": "new-product-f7c247eb",
-    "title": "vivo 正式发布智能体大模型矩阵，并重磅预研 30B MoE 端侧大模型",
-    "sourceUrl": "https://news.aibase.com/zh/news/31091",
-    "sourceLabel": "AIbase基地",
-    "sourceType": "media",
-    "discoverySource": "AIBase",
-    "publishedAt": "2026-09-16T06:59:45.000Z",
-    "discoveredAt": "2026-09-21T07:56:36.729Z",
-    "status": "accepted_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 8,
-    "reviewedAt": "2026-09-21",
-    "reviewReason": "自动审核：可信媒体确认，且新产品与重大变化信号明确"
-  },
-  {
-    "id": "new-product-242b3519",
-    "title": "科大讯飞推出全场景 AI 生产力工作台 AStudio",
-    "sourceUrl": "https://mp.weixin.qq.com/s/Oe8wEFhFmppMJWyGyesGng",
-    "sourceLabel": "AI工具集 / 讯飞开放平台",
-    "sourceType": "media",
-    "discoverySource": "AI工具集",
-    "publishedAt": "2026-09-16T00:00:00.000Z",
-    "discoveredAt": "2026-09-21T07:56:36.738Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-21",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-3ebd44c1",
-    "title": "Anthropic 将 Claude Cowork 与聊天合并为统一 Claude，并推出 Docs 和 Slides",
-    "sourceUrl": "https://claude.com/blog/cowork-is-now-claude",
-    "sourceLabel": "Claude：Blog（网页）",
-    "sourceType": "media",
-    "publishedAt": "2026-09-15T16:00:00.000Z",
-    "discoveredAt": "2026-09-21T07:55:45.548Z",
-    "status": "accepted_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-21",
-    "reviewReason": "自动审核：官方一手信源确认新 Agent 产品或独立入口"
-  },
-  {
-    "id": "new-product-5a7cc622",
-    "title": "飞书发布8.0版与豆包工作原生融合 谢欣：把智能体当“一等公民” - 新京报",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zcGtHclhMbndwV05JYUxkWDZyNXRIaFZBZks2NXJYaFlJNnctOXE3d0tJVG95YWYyU21mS29mNWpVTDFuV2ZuZDhvVF9XMi1RYkM5cHF0U0xjcFRIak95dlFB?oc=5",
-    "sourceLabel": "新京报",
-    "sourceType": "media",
-    "publishedAt": "2026-09-15T09:33:00.000Z",
-    "discoveredAt": "2026-09-21T07:54:49.529Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-21",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-62eb5b5a",
-    "title": "国家超算互联网平台已累计上线智能体400余个",
-    "sourceUrl": "https://mp.weixin.qq.com/s/YS_cN1BmVccrGqA4QNahaA",
-    "sourceLabel": "AI工具集 / 超算互联网",
-    "sourceType": "media",
-    "discoverySource": "AI工具集",
-    "publishedAt": "2026-09-15T00:00:00.000Z",
-    "discoveredAt": "2026-09-21T07:56:36.739Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-21",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-f2e09bc7",
-    "title": "300个Agent组团搬砖，Kimi深夜上线“AI打工人” - 第一财经",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KTnktaE1rX21HZFFuNVNOV2lGSmpzOHN2WlNicWM1QTZLd3JSSDRObTRPQktwblE4ZGdjMmpMX004TG9od25vZl83aVN4ZDQ3cVlN?oc=5",
-    "sourceLabel": "第一财经",
-    "sourceType": "media",
-    "publishedAt": "2026-09-14T20:54:50.000Z",
-    "discoveredAt": "2026-09-21T07:54:49.529Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-21",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-79b6489e",
-    "title": "豆包手机助手消费者版发布：推出 GUI 协议，三方 App 可自主拒绝 AI 自动操作",
-    "sourceUrl": "https://news.aibase.com/zh/news/31023",
-    "sourceLabel": "AIbase基地",
-    "sourceType": "media",
-    "discoverySource": "AIBase",
-    "publishedAt": "2026-09-14T03:30:34.000Z",
-    "discoveredAt": "2026-09-14T07:52:09.992Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-14",
-    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
-  },
-  {
-    "id": "new-product-edaeb075",
-    "title": "豆包手机助手消费者版发布:AI键指纹直唤，跨应用Agent再升级  ",
-    "sourceUrl": "https://news.aibase.com/zh/news/31017",
-    "sourceLabel": "AIbase基地",
-    "sourceType": "media",
-    "discoverySource": "AIBase",
-    "publishedAt": "2026-09-14T02:36:30.000Z",
-    "discoveredAt": "2026-09-14T07:52:09.994Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-14",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
   }
 ]

@@ -1,5 +1,18 @@
 window.MAJOR_UPDATES = [
   {
+    "id": "2026-11-23-p02-workbuddy-e85cbadc",
+    "productSlug": "p02-workbuddy",
+    "date": "2026-11-23",
+    "category": "重大版本",
+    "title": "腾讯 AI 桌面智能体工作台 WorkBuddy 上线电脑操控能力",
+    "summary": "WorkBuddy（腾讯） 出现新的关键能力变化、商业或开放范围变化、明确事件词。自动审核确认其信源和事件强度达到正式时间线的收录标准。",
+    "impact": "可能改变产品商业化、合作生态或使用入口",
+    "sourceUrl": "https://mp.weixin.qq.com/s/9lAJiEkOWDqfGtfhvYt4bw",
+    "sourceLabel": "AI工具集 / 腾讯WorkBuddy",
+    "verifiedAt": "2026-11-23",
+    "autoReviewed": true
+  },
+  {
     "id": "2026-11-11-new-product-1ff95b13",
     "productSlug": null,
     "date": "2026-11-11",
