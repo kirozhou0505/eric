@@ -1,23 +1,27 @@
-# 2026-11-23 自动审核记录
+# 2026-11-30 自动审核记录
 
 运行时区：Asia/Shanghai
 
-- 自动正式收录：1 条
-- 自动暂缓：2 条
+- 自动正式收录：0 条
+- 自动暂缓：6 条
 - 自动拒绝：0 条
 
 ## 自动正式收录
 
 | 产品 | 事件 | 结论 |
 |---|---|---|
-| WorkBuddy（腾讯） | [腾讯 AI 桌面智能体工作台 WorkBuddy 上线电脑操控能力](https://mp.weixin.qq.com/s/9lAJiEkOWDqfGtfhvYt4bw) | 自动审核：可信媒体、产品关联明确且属于重大变化 |
+| 无 | 无 | 无 |
 
 ## 自动暂缓
 
 | 产品 | 事件 | 结论 |
 |---|---|---|
-| 新产品候选 | [国内首个！蚂蚁阿福医生版上线“循证金标准”UpToDate ，打造全场景医生AI工作台](https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0JFVHU3YjZiQ3VyY21URDJFTWE0bVBkQjNKMjJYOVR5QlRIcEJJLW0zZV93RnNtTi1uZ3RhRHN4emJqVFdNcHR5bGJBRFV4SG5XUmdaNU91R2NPcnBGd1JCN001WFpUU3EzeEM2WGRlRERadmI2NTdhb1BFVDR5VzRVQzZ2aHdjX2JyWg?oc=5) | 自动审核：产品信号明确，但仍需补充一手或可信媒体信源 |
-| 新产品候选 | [谷歌发布 Gemini 4 Neon，速度飙升 3 倍还支持百万上下文](https://news.aibase.com/zh/news/32396) | 自动审核：尚未形成明确的新 Agent 产品或独立入口信号 |
+| Qclaw（腾讯） | [行业首家开源多智能体协作平台越南河内快5APP下载发布，定义边缘计算新范式](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ENHg3WUF6SU1wUk9WOXM4VjF6UmdsTTlHWTZqOW9WVWNxUXVtRTk1YnpvdVRZdVRSZ2ZNNGlZMkVnRlBUYkxWellHaFVrSmlKX3g5MHRLRFFzektDRU1ZeEZ3?oc=5) | 自动审核：产品关联度不足，保留候选等待复核，不再直接拒绝 |
+| 千问办公（Qwen Office） | [淘宝、抖音、小红书商家可领!千问办公免费开放2000积分权益](https://news.aibase.com/zh/news/32597) | 自动审核：事件可能相关，但信源或事件强度仍需复核 |
+| 新产品候选 | [腾讯 AI 生产力补上语音入口，AI 原生语音助手 Chatterfly 正式发布](https://news.aibase.com/zh/news/32598) | 自动审核：尚未形成明确的新 Agent 产品或独立入口信号 |
+| 新产品候选 | [Cloudflare：推出 Search for Agents](https://news.google.com/rss/articles/CBMifEFVX3lxTE5DamJ3UmNUcF9EVTBLOE5udktBVVdBZWE0eUpkLTVoVkM2cjdaSUZEUDZXcVU1Q1QtRm01V1hLdFlwbVc0UjZNZFVEZVVzUG13R3ZuNloxNnY3MHpJQjc5VTBXX0tKRDJ4LURMcXR4b1FXaFJUYzM5cXhURnE?oc=5) | 自动审核：产品信号明确，但仍需补充一手或可信媒体信源 |
+| 新产品候选 | [ShellBench基准测试发布 个人AI智能体日常任务可靠性待提升](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBic3dXQVJBRjRXcE95UTZscVJ2azJLTzY3NkZmNlRsSDJiNmE4ZmtqVXg2TVJvM0xOdXJHSzB1U09QdWVUYTZjOQ?oc=5) | 自动审核：产品信号明确，但仍需补充一手或可信媒体信源 |
+| 新产品候选 | [蚂蚁OceanBase发布AI数据平台:统一管理多模态数据，为Agent提供业务上下文](https://news.aibase.com/zh/news/32492) | 自动审核：产品信号明确，但仍需补充一手或可信媒体信源 |
 
 ## 自动拒绝
 

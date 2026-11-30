@@ -6,7 +6,7 @@ window.PRODUCT_VISUALS = {
   },
   "p02-workbuddy": {
     "icon": "assets/product-icons/p02-workbuddy.svg",
-    "source": "https://assets.workbuddy.cn/web/workbuddy/7b25e1f24385a28a7c133de175ff1dc2bc6b455e/assets/logo.svg",
+    "source": "https://assets.workbuddy.cn/web/workbuddy/bdd8a00853b892b17d3d5d40c297deb816e50a79/assets/logo.svg",
     "status": "collected"
   },
   "p03-ai": {
@@ -171,7 +171,7 @@ window.PRODUCT_VISUALS = {
   },
   "p40-loomy": {
     "icon": "assets/product-icons/p40-loomy.png",
-    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Floomy.xunfei.cn%2F&sz=128",
+    "source": "https://loomy.xunfei.cn/icon.png?5f7e7b8be5d4c76b",
     "status": "collected"
   },
   "p31-gemini-spark-google": {
@@ -241,7 +241,7 @@ window.PRODUCT_VISUALS = {
   },
   "p49-grok-team-bots": {
     "icon": "assets/product-icons/p49-grok-team-bots.png",
-    "source": "https://x.ai/apple-icon.png?apple-icon.167itqrsbgzm4.png?dpl=8348db23b9632ff4e174557b5808f78abe477cb3",
+    "source": "https://x.ai/apple-icon.png?apple-icon.167itqrsbgzm4.png?dpl=0c0ac50f3a8cd1b1c0fd97673f29885397d81b96",
     "status": "collected"
   },
   "p50-wanyouwujie": {

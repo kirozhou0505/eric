@@ -740,6 +740,25 @@
     "reviewReason": "自动审核：产品关联度不足，保留候选等待复核，不再直接拒绝"
   },
   {
+    "id": "p14-qclaw-2e8d1cab",
+    "productSlug": "p14-qclaw",
+    "productName": "Qclaw（腾讯）",
+    "title": "行业首家开源多智能体协作平台越南河内快5APP下载发布，定义边缘计算新范式 - 集微网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ENHg3WUF6SU1wUk9WOXM4VjF6UmdsTTlHWTZqOW9WVWNxUXVtRTk1YnpvdVRZdVRSZ2ZNNGlZMkVnRlBUYkxWellHaFVrSmlKX3g5MHRLRFFzektDRU1ZeEZ3?oc=5",
+    "sourceLabel": "集微网",
+    "sourceType": "media",
+    "publishedAt": "2026-11-25T20:14:06.000Z",
+    "discoveredAt": "2026-11-30T11:28:07.933Z",
+    "score": 6,
+    "reasons": [
+      "关键能力变化 +4",
+      "明确事件词 +2"
+    ],
+    "status": "deferred_auto",
+    "reviewedAt": "2026-11-30",
+    "reviewReason": "自动审核：产品关联度不足，保留候选等待复核，不再直接拒绝"
+  },
+  {
     "id": "p12-codex-open-ai-269d36ea",
     "productSlug": "p12-codex-open-ai",
     "productName": "Codex桌面版（Open AI）",
@@ -1968,6 +1987,26 @@
     "status": "deferred_auto",
     "reviewedAt": "2026-06-08",
     "reviewReason": "自动审核：事件可能相关，但信源或事件强度不足以无人值守发布"
+  },
+  {
+    "id": "p46-qwen-office-6d825ffa",
+    "productSlug": "p46-qwen-office",
+    "productName": "千问办公（Qwen Office）",
+    "title": "淘宝、抖音、小红书商家可领!千问办公免费开放2000积分权益",
+    "sourceUrl": "https://news.aibase.com/zh/news/32597",
+    "sourceLabel": "AIbase基地",
+    "sourceType": "media",
+    "discoverySource": "AIBase",
+    "publishedAt": "2026-11-30T03:21:14.000Z",
+    "discoveredAt": "2026-11-30T11:29:16.847Z",
+    "score": 5,
+    "reasons": [
+      "商业或开放范围变化 +3",
+      "明确事件词 +2"
+    ],
+    "status": "deferred_auto",
+    "reviewedAt": "2026-11-30",
+    "reviewReason": "自动审核：事件可能相关，但信源或事件强度仍需复核"
   },
   {
     "id": "p02-workbuddy-87f4e541",

@@ -1,5 +1,83 @@
 [
   {
+    "id": "new-product-b86ee510",
+    "title": "腾讯 AI 生产力补上语音入口，AI 原生语音助手 Chatterfly 正式发布",
+    "sourceUrl": "https://news.aibase.com/zh/news/32598",
+    "sourceLabel": "AIbase基地",
+    "sourceType": "media",
+    "discoverySource": "AIBase",
+    "publishedAt": "2026-11-30T04:48:38.000Z",
+    "discoveredAt": "2026-11-30T11:29:16.847Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 8,
+    "reviewedAt": "2026-11-30",
+    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
+  },
+  {
+    "id": "new-product-6ed708e8",
+    "title": "Cloudflare：推出 Search for Agents - remio",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DamJ3UmNUcF9EVTBLOE5udktBVVdBZWE0eUpkLTVoVkM2cjdaSUZEUDZXcVU1Q1QtRm01V1hLdFlwbVc0UjZNZFVEZVVzUG13R3ZuNloxNnY3MHpJQjc5VTBXX0tKRDJ4LURMcXR4b1FXaFJUYzM5cXhURnE?oc=5",
+    "sourceLabel": "remio",
+    "sourceType": "media",
+    "publishedAt": "2026-11-26T12:25:29.000Z",
+    "discoveredAt": "2026-11-30T11:28:11.984Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-11-30",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-fa90af10",
+    "title": "ShellBench基准测试发布 个人AI智能体日常任务可靠性待提升 - 品玩",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBic3dXQVJBRjRXcE95UTZscVJ2azJLTzY3NkZmNlRsSDJiNmE4ZmtqVXg2TVJvM0xOdXJHSzB1U09QdWVUYTZjOQ?oc=5",
+    "sourceLabel": "品玩",
+    "sourceType": "media",
+    "publishedAt": "2026-11-25T02:24:18.000Z",
+    "discoveredAt": "2026-11-30T11:28:12.188Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-11-30",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-d003f7a5",
+    "title": "蚂蚁OceanBase发布AI数据平台:统一管理多模态数据，为Agent提供业务上下文",
+    "sourceUrl": "https://news.aibase.com/zh/news/32492",
+    "sourceLabel": "AIbase基地",
+    "sourceType": "media",
+    "discoverySource": "AIBase",
+    "publishedAt": "2026-11-24T03:27:10.000Z",
+    "discoveredAt": "2026-11-30T11:29:16.869Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-11-30",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
     "id": "new-product-2ecdfc07",
     "title": "国内首个！蚂蚁阿福医生版上线“循证金标准”UpToDate ，打造全场景医生AI工作台 - Sohu",
     "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0JFVHU3YjZiQ3VyY21URDJFTWE0bVBkQjNKMjJYOVR5QlRIcEJJLW0zZV93RnNtTi1uZ3RhRHN4emJqVFdNcHR5bGJBRFV4SG5XUmdaNU91R2NPcnBGd1JCN001WFpUU3EzeEM2WGRlRERadmI2NTdhb1BFVDR5VzRVQzZ2aHdjX2JyWg?oc=5",
@@ -1918,64 +1996,5 @@
     "score": 8,
     "reviewedAt": "2026-09-21",
     "reviewReason": "自动审核：属于传闻、资本噪音、榜单政策或非产品事件"
-  },
-  {
-    "id": "new-product-280f84f2",
-    "title": "阶跃星辰推出旗舰模型 Step 5 Preview",
-    "sourceUrl": "https://mp.weixin.qq.com/s/WLnBfojjQHcuiqI6wteQUw",
-    "sourceLabel": "AI工具集 / 阶跃StepFun",
-    "sourceType": "media",
-    "discoverySource": "AI工具集",
-    "publishedAt": "2026-09-20T00:00:00.000Z",
-    "discoveredAt": "2026-09-21T07:56:36.736Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-21",
-    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
-  },
-  {
-    "id": "new-product-1acf02c3",
-    "title": "沙利文发布《2026年全球桌面AI智能体市场研究报告》 - frostchina.com",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZ1dsYkZKMWt4WGh5Q0YyMHNzLV9iOXFEZ0ZvNTJRVlI1QnJPcGdRU0x4cHhiWDcyNzN3TGJueVZlcUF4THJZZmR3blhrTzlCbjN5M0JheUJLd043WENKZ2toMHJoVGViaC1qdGFCVHRXQnJLaXhHSmlSNG55aG8?oc=5",
-    "sourceLabel": "frostchina.com",
-    "sourceType": "media",
-    "publishedAt": "2026-09-19T23:47:20.000Z",
-    "discoveredAt": "2026-09-21T07:54:49.107Z",
-    "status": "rejected_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-21",
-    "reviewReason": "自动审核：属于传闻、资本噪音、榜单政策或非产品事件"
-  },
-  {
-    "id": "new-product-9121affe",
-    "title": "腾讯 AI 语音助手 Chatterfly 低调内测：开口即成稿，数据只存本地",
-    "sourceUrl": "https://news.aibase.com/zh/news/31144",
-    "sourceLabel": "AIbase基地",
-    "sourceType": "media",
-    "discoverySource": "AIBase",
-    "publishedAt": "2026-09-18T01:31:54.000Z",
-    "discoveredAt": "2026-09-21T07:56:36.721Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 5,
-    "reviewedAt": "2026-09-21",
-    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
   }
 ]
