@@ -6,7 +6,7 @@ window.PRODUCT_VISUALS = {
   },
   "p02-workbuddy": {
     "icon": "assets/product-icons/p02-workbuddy.svg",
-    "source": "https://assets.workbuddy.cn/web/workbuddy/bdd8a00853b892b17d3d5d40c297deb816e50a79/assets/logo.svg",
+    "source": "https://assets.workbuddy.cn/web/workbuddy/28e4c5b3ac7a200d0c40d1face82fc7798508469/assets/logo.svg",
     "status": "collected"
   },
   "p03-ai": {
@@ -120,8 +120,8 @@ window.PRODUCT_VISUALS = {
     "status": "collected"
   },
   "p23-stepclaw": {
-    "icon": "assets/product-icons/p23-stepclaw.svg",
-    "source": "https://chat.stepfun.com/svg/favicon.svg",
+    "icon": "assets/product-icons/p23-stepclaw.png",
+    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fwww.stepfun.com%2Fdownload&sz=128",
     "status": "collected"
   },
   "p24-skyclaw": {
@@ -161,7 +161,7 @@ window.PRODUCT_VISUALS = {
   },
   "p38-wps-claw": {
     "icon": "assets/product-icons/p38-wps-claw.ico",
-    "source": "https://lingxi.cn/favicon.ico",
+    "source": "https://lingxi.wps.cn/official/favicon.ico",
     "status": "collected"
   },
   "p39-astronclaw": {
@@ -170,8 +170,8 @@ window.PRODUCT_VISUALS = {
     "status": "collected"
   },
   "p40-loomy": {
-    "icon": "assets/product-icons/p40-loomy.png",
-    "source": "https://loomy.xunfei.cn/icon.png?5f7e7b8be5d4c76b",
+    "icon": "assets/product-icons/p40-loomy.ico",
+    "source": "https://loomy.xunfei.cn/favicon.ico",
     "status": "collected"
   },
   "p31-gemini-spark-google": {
@@ -206,7 +206,7 @@ window.PRODUCT_VISUALS = {
   },
   "p42-hermes-agent": {
     "icon": "assets/product-icons/p42-hermes-agent.ico",
-    "source": "https://hermes-agent.nousresearch.com/docs/img/favicon.ico",
+    "source": "https://hermesagent.com/docs/img/favicon.ico",
     "status": "collected"
   },
   "p43-kimi-work": {
@@ -240,8 +240,8 @@ window.PRODUCT_VISUALS = {
     "status": "collected"
   },
   "p49-grok-team-bots": {
-    "icon": "assets/product-icons/p49-grok-team-bots.png",
-    "source": "https://x.ai/apple-icon.png?apple-icon.167itqrsbgzm4.png?dpl=0c0ac50f3a8cd1b1c0fd97673f29885397d81b96",
+    "icon": "assets/product-icons/p49-grok-team-bots.svg",
+    "source": "https://grok.com/grok-marketing-site/favicon.svg",
     "status": "collected"
   },
   "p50-wanyouwujie": {

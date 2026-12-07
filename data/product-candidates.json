@@ -1,5 +1,198 @@
 [
   {
+    "id": "new-product-db94967d",
+    "title": "极光旗下GPTBots.ai 发布企业级AI 工作台GWork：员工轻松用AI，企业安心管AI_公司新闻_财经 - 证券之星",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ROXJXMHNhbVNXM2ZVUk5FMVFKeUpUekxmZUhKMjVjT3dtdGpuWUhGUTZYbEx6MGwtV3pSU3Z3Q1pHYVJQSEEtMXp5MHBrSk12eE5fbXJ0d1c1a0YxUU1qUA?oc=5",
+    "sourceLabel": "证券之星",
+    "sourceType": "media",
+    "publishedAt": "2026-12-07T09:24:12.000Z",
+    "discoveredAt": "2026-12-07T11:25:14.600Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-07",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-83722c76",
+    "title": "Zoho Desk 推出 Blended Agents，引入人工审核与接管 - remio",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUzh1ZVR6Z2t3R2tFdHhYVXdmaVNWb3NMVFhMTHBvVkg3UHdlZ2wyN0NEVkdlNU1JcjE3Z2tPTW5zOXpDM1dZWGU4WTBMYnN5YkswWVE4TThOT19veVRERjVNcHlCQXJtWTZabjNXRFRfM0h5WGVqZGg2dG5qcTZtNXZR?oc=5",
+    "sourceLabel": "remio",
+    "sourceType": "media",
+    "publishedAt": "2026-12-04T18:14:55.000Z",
+    "discoveredAt": "2026-12-07T11:25:14.600Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-07",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-43358afe",
+    "title": "IBM 推出面向智能体的 Granite 文档模型 - remio",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeWJ5Sm8tVUNxdEloUmtNV25EV2tubmp0VlAwN0xWMzJqNHdWbFVaRTNRejcyTmVzbUxNT2l3RjNpMjJ5YVVLUTYxSERKWGViMEE4UDVZamRUM25kRjc2R1d6R1lPVllFOW40XzUzSVc4ZzJzcU9KdEdNc2FHU3dHSnM5TVNLZw?oc=5",
+    "sourceLabel": "remio",
+    "sourceType": "media",
+    "publishedAt": "2026-12-04T13:51:19.000Z",
+    "discoveredAt": "2026-12-07T11:25:14.600Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-07",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-3f8d7420",
+    "title": "Meshy 推出 Agent 桌面应用，瞄准可动 3D 打印模型 - remio",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbXdpeGM5VUZlcXN3N2VHdzZtSE5kMWx5OXNNZThBVFpvanM5Q2ZTUnFYek9uT3dKZWg2M0NCdVE3b2hGckR3M1dvQXhRdF9McEk3S09kNlNiUWI3S2F2ZXdDU2ZrSThTanVPU1NrRXVpblVpT0xWbmRiT2VjVWktTWwxU3Y2UlU?oc=5",
+    "sourceLabel": "remio",
+    "sourceType": "media",
+    "publishedAt": "2026-12-04T00:51:04.000Z",
+    "discoveredAt": "2026-12-07T11:25:14.600Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-07",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-2c3470ba",
+    "title": "AgentCloak 推出 Pre-Router，在 AI 请求发出前替换敏感数据 - remio",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xRERIV1hxbkNjSkYwX2lxbVMzUkIwX1NvU0Rub0NoVWFTWFNNdE9FSllycVRKUnlVZG1aZXJhVE5nMmdnaFM3NFZQajNEbHlHdlhmUS1JeHdCczcyOVQ0MHZsdDNQSExqTDMzZ2t0RXNNUE5tR1VFSXVGb0RxRTA?oc=5",
+    "sourceLabel": "remio",
+    "sourceType": "media",
+    "publishedAt": "2026-12-04T00:49:09.000Z",
+    "discoveredAt": "2026-12-07T11:25:14.600Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-07",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-6e4c2c10",
+    "title": "腾讯混元开放 Hy4 数学研究原始思维链轨迹",
+    "sourceUrl": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A",
+    "sourceLabel": "AI工具集 / 腾讯混元",
+    "sourceType": "media",
+    "discoverySource": "AI工具集",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "discoveredAt": "2026-12-07T11:25:50.563Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 0,
+    "reviewedAt": "2026-12-07",
+    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
+  },
+  {
+    "id": "new-product-3c05a33c",
+    "title": "Barmeter 发布声明介绍 AI 智能体安全研究 - remio",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSW14QWphY0FXSVdoUmZqR3RhQVhobVk1UUg0MGx2UGdsSllCVWhScTMwa054QUxucnQ5MHZwX3VOak94dm1xUWFVWjM1bWE1ZHNfelRDcjJMd3o2d2ktVVktb2U0V1VyMUJub1R3QjBzQ094SjBtQjVWTGp2V1dvY3E1QWY?oc=5",
+    "sourceLabel": "remio",
+    "sourceType": "media",
+    "publishedAt": "2026-12-03T16:21:05.000Z",
+    "discoveredAt": "2026-12-07T11:25:14.600Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-07",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-4777673d",
+    "title": "深化AI外贸垂类应用 焦点科技推出外贸企业专属AI工作台 - 新浪财经",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqQUZWNW5Bc3ZlNmNhZmxUd1dXR2h2WUxmSmxmMjNvd3BlWmdzQkprWUtVWENlQ1ltRDYyQ1NKYXRrOXhHM0VIYjN1WTRNSDBSakxLTk9QMEtnT3EtbjhSN09YNjZkZVJSUWx1aFZSUmdzQVg1M3F1aw?oc=5",
+    "sourceLabel": "新浪财经",
+    "sourceType": "media",
+    "publishedAt": "2026-12-03T06:54:09.000Z",
+    "discoveredAt": "2026-12-07T11:25:14.600Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-07",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-6bec4b51",
+    "title": "LiblibAI 推出 AI 影视创作应用 LibTV桌面端",
+    "sourceUrl": "https://mp.weixin.qq.com/s/1j5-DEZlG-oDxmHMlAJ2UA",
+    "sourceLabel": "AI工具集 / LibTV",
+    "sourceType": "media",
+    "discoverySource": "AI工具集",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "discoveredAt": "2026-12-07T11:25:50.563Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-07",
+    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
+  },
+  {
+    "id": "new-product-f84ffd39",
+    "title": "豆包工作推出团队智能体「豆包工作 AI 同事」",
+    "sourceUrl": "https://mp.weixin.qq.com/s/y9A6x2d5jpQwMxlGwup3FA",
+    "sourceLabel": "AI工具集 / 豆包工作",
+    "sourceType": "media",
+    "discoverySource": "AI工具集",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "discoveredAt": "2026-12-07T11:25:50.563Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-07",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
     "id": "new-product-b86ee510",
     "title": "腾讯 AI 生产力补上语音入口，AI 原生语音助手 Chatterfly 正式发布",
     "sourceUrl": "https://news.aibase.com/zh/news/32598",
@@ -1819,182 +2012,5 @@
     "score": 2,
     "reviewedAt": "2026-10-05",
     "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-443bbc15",
-    "title": "Accio与数贸会联合上线“数贸会agent”：超2000家展商轻松逛 - 电商派",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwbkppVjhRV0ZaUElybHFaNU0ybzZGU3ROWElkamoxRDJPZUhqODlDdTBGZUZPMFR5aEJWYVhSeVItUnpIX0tfeG96NTJkT0JMZHdBUHU2WHVzOEFfamhMNA?oc=5",
-    "sourceLabel": "电商派",
-    "sourceType": "media",
-    "publishedAt": "2026-09-24T07:42:00.000Z",
-    "discoveredAt": "2026-09-28T08:37:46.395Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-28",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-adffd889",
-    "title": "Meta发布首款无摄像头AI眼镜及第三代Ray-Ban Meta，全系接入AI助手Muse",
-    "sourceUrl": "https://news.aibase.com/zh/news/31318",
-    "sourceLabel": "AIbase基地",
-    "sourceType": "media",
-    "discoverySource": "AIBase",
-    "publishedAt": "2026-09-24T01:00:36.000Z",
-    "discoveredAt": "2026-09-28T08:40:51.048Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-28",
-    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
-  },
-  {
-    "id": "new-product-5ee9e350",
-    "title": "腾讯云推出Tencent Cloud DataBuddy— 面向智能体原生的数据与AI工作台 - 富途牛牛",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbS1GU21nZm1SRzFtMm9mdFhFSGIzZWlrSm9WTlpXOEM3VEN0ZU1qanJWaWRrai1OZ3d2bUFMVDA0c1BFalNRdVFuVWRyTHFnMjdJX0JsV1A3WGxfQWNjMVo2ekVUZU1rbVZDNFl1MXVaYlFxVFhDdGJCbUdyQjZmbmxiX2daVlk1RER3QVRidjNkRHJ0VFUwZS1hR0ZjZm4tVldF?oc=5",
-    "sourceLabel": "富途牛牛",
-    "sourceType": "media",
-    "publishedAt": "2026-09-23T06:03:37.000Z",
-    "discoveredAt": "2026-09-28T08:37:46.395Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-28",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-9161a399",
-    "title": "阿里推出 AI 手机全栈解决方案 Qwen Intelligence",
-    "sourceUrl": "https://mp.weixin.qq.com/s/VtdRnD7xIquJJiWhmUdahg",
-    "sourceLabel": "AI工具集 / 千问大模型",
-    "sourceType": "media",
-    "discoverySource": "AI工具集",
-    "publishedAt": "2026-09-23T00:00:00.000Z",
-    "discoveredAt": "2026-09-28T08:40:51.064Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-28",
-    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
-  },
-  {
-    "id": "new-product-15971a7f",
-    "title": "OpenAI内部AI已能自主训练模型，奥特曼发布全球安全倡议应对RSI逼近",
-    "sourceUrl": "https://news.aibase.com/zh/news/31271",
-    "sourceLabel": "AIbase基地",
-    "sourceType": "media",
-    "discoverySource": "AIBase",
-    "publishedAt": "2026-09-22T08:02:05.000Z",
-    "discoveredAt": "2026-09-28T08:40:51.056Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-28",
-    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
-  },
-  {
-    "id": "new-product-9d9eac5c",
-    "title": "小米发布并开源 MiMo-V2.6:AA 智能指数46分登顶最强开源模型",
-    "sourceUrl": "https://news.aibase.com/zh/news/31249",
-    "sourceLabel": "AIbase基地",
-    "sourceType": "media",
-    "discoverySource": "AIBase",
-    "publishedAt": "2026-09-22T01:37:34.000Z",
-    "discoveredAt": "2026-09-28T08:40:51.060Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-28",
-    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
-  },
-  {
-    "id": "new-product-6e4210da",
-    "title": "Kimi 推出 Kimi Code 桌面客户端 Kimi Code Desktop",
-    "sourceUrl": "https://mp.weixin.qq.com/s/0x-tXOxlutrxE9YNODng0A",
-    "sourceLabel": "AI工具集 / 月之暗面 Kimi",
-    "sourceType": "media",
-    "discoverySource": "AI工具集",
-    "publishedAt": "2026-09-22T00:00:00.000Z",
-    "discoveredAt": "2026-09-28T08:40:51.064Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-28",
-    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
-  },
-  {
-    "id": "new-product-17d15f",
-    "title": "阶跃星辰发布Step5Preview，单任务成本仅为Claude Opus5的1/8",
-    "sourceUrl": "https://news.aibase.com/zh/news/31187",
-    "sourceLabel": "AIbase基地",
-    "sourceType": "media",
-    "discoverySource": "AIBase",
-    "publishedAt": "2026-09-20T03:07:17.000Z",
-    "discoveredAt": "2026-09-21T07:56:36.711Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-21",
-    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
-  },
-  {
-    "id": "new-product-ca36f574",
-    "title": "沙利文联合头豹正式发布《2026年全球桌面AI智能体市场研究报告》 - frostchina.com",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOSHF5R0s3VF9KUjluaXFWeGo1VUIxZ1A0ZEtseE1xX2FzcHRBT1VBbXRtbUxnYmNuQ3dNMU12RVJhdXVmT0d0UEwyeDdOM1I3empSTU0zN3lXX19OYmZ1dHhXYzktTHFqekJFc0ptdkQyTDY2U0xaVjluelMyMUk?oc=5",
-    "sourceLabel": "frostchina.com",
-    "sourceType": "media",
-    "publishedAt": "2026-09-20T02:51:31.000Z",
-    "discoveredAt": "2026-09-21T07:54:49.107Z",
-    "status": "rejected_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 8,
-    "reviewedAt": "2026-09-21",
-    "reviewReason": "自动审核：属于传闻、资本噪音、榜单政策或非产品事件"
   }
 ]
