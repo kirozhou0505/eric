@@ -66,12 +66,12 @@ GitHub Actions（`.github/workflows/discover-major-updates.yml`）每周一北�
 
 站点部署在 **Cloudflare Pages**（项目名 `agent-index-intelligence`）。
 
-部署工作流 `.github/workflows/deploy-cloudflare-pages.yml` 在 push 到 `main` 时触发，先运行 `npm run validate`，再用 `wrangler pages deploy` 发布。该部署步骤需要以下仓库 Secrets：
+部署工作流 `.github/workflows/deploy-cloudflare-pages.yml` 支持 push 到 `main`、在 `main` 上手动运行，以及每周更新在成功提交变更后直接调用。周更没有变更时不会部署。部署会检出触发它的确切提交，运行 `npm run validate`，并在发布前确认该提交仍是 `main` 的最新版本，再用 `wrangler pages deploy` 发布。该部署步骤需要以下仓库 Secrets：
 
 - `CLOUDFLARE_API_TOKEN`：Cloudflare API Token（需包含 **Account → Cloudflare Pages → Edit** 权限）
 - `CLOUDFLARE_ACCOUNT_ID`：`1fccb4754590c95e5ea502534bcebb9f`
 
-> ⚠️ 未配置上述 Secrets 时，工作流的部署步骤会被 `if` 条件**跳过**（任务整体仍显示成功），线上不会更新。在 Secrets 配好之前，每次需要上线都要手动部署：
+> 未配置上述 Secrets 时，部署任务会明确报错，不会悄悄跳过。配置后，可从 GitHub Actions 在 `main` 上手动运行部署工作流补发。也可在已认证的环境中，用检出的最新 `main` 手动部署：
 
 ```bash
 npx wrangler pages deploy . --project-name=agent-index-intelligence --branch=main
