@@ -1,5 +1,82 @@
 [
   {
+    "id": "new-product-b9eadc3e",
+    "title": "Anthropic 开放主动式 AI 智能体 Claude Duet",
+    "sourceUrl": "https://mp.weixin.qq.com/s/N9AV_4aEqOAaxGhzwdfnsQ",
+    "sourceLabel": "AI工具集 / 量子位",
+    "sourceType": "media",
+    "discoverySource": "AI工具集",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "discoveredAt": "2026-12-14T17:15:20.723Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 0,
+    "reviewedAt": "2026-12-15",
+    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
+  },
+  {
+    "id": "new-product-249037f4",
+    "title": "Meta拟推出“Hatch”人工智能智能体，月费最高200美元 - TradingView",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PTzZoUFo2ZFZkOUtLMl95dlJGU0g2UFFJWElMT0tyVGhCVzB0R1pJLS1oS3RfNVJ0RXpPR1Y1djh1RWFscllraHhIbHB6dS1sVGxZTlBPSVl4UV9TeS1QR0JsdTV4b0hNSXc?oc=5",
+    "sourceLabel": "TradingView",
+    "sourceType": "media",
+    "publishedAt": "2026-12-10T23:14:36.000Z",
+    "discoveredAt": "2026-12-14T17:14:28.033Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-15",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-b98b47c5",
+    "title": "Zerostack Client SDK 发布 1.0.0，支持 Rust 程序控制 Agent 进程 - remio",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWkQ5QWlnWEpaamVhV2NxSnlZSTdSLWJTbzJOU3JfVmFOV2wtMEdBb0RndWEtWFZwaGdLR3ZXLWl2cW1CemZlWkhRSVZ0R3k0a0hXWk4zY01mMU1mTzB4OUczb2J1RDBZR3FEZ3FoSmRiRTFiZnlXYVl3bVZEaUxBR1dKX3Q?oc=5",
+    "sourceLabel": "remio",
+    "sourceType": "media",
+    "publishedAt": "2026-12-10T11:18:42.000Z",
+    "discoveredAt": "2026-12-14T17:14:27.770Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-15",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-a39af16c",
+    "title": "阿里发布全新Qoder智能体工作台 内置Qwen3.8-Max等多款前沿模型 - 品玩",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNeEZVR2kydnVkb0p5N3A1N25KMFR2eU9CLUFydnlQMlNSM2g1ZWx3c1lEb3ZibWF5LXBWREl4cEVDV29wLUFYXw?oc=5",
+    "sourceLabel": "品玩",
+    "sourceType": "media",
+    "publishedAt": "2026-12-10T07:44:49.000Z",
+    "discoveredAt": "2026-12-14T17:14:27.770Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-15",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
     "id": "new-product-db94967d",
     "title": "极光旗下GPTBots.ai 发布企业级AI 工作台GWork：员工轻松用AI，企业安心管AI_公司新闻_财经 - 证券之星",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ROXJXMHNhbVNXM2ZVUk5FMVFKeUpUekxmZUhKMjVjT3dtdGpuWUhGUTZYbEx6MGwtV3pSU3Z3Q1pHYVJQSEEtMXp5MHBrSk12eE5fbXJ0d1c1a0YxUU1qUA?oc=5",
@@ -1898,119 +1975,5 @@
     "score": 8,
     "reviewedAt": "2026-09-28",
     "reviewReason": "自动审核：属于传闻、资本噪音、榜单政策或非产品事件"
-  },
-  {
-    "id": "new-product-fc69485",
-    "title": "xAI 发布 Team Bots：可与团队共同学习工作的 Grok 智能体",
-    "sourceUrl": "https://x.ai/news/team-bots",
-    "sourceLabel": "xAI：News（网页）",
-    "sourceType": "media",
-    "publishedAt": "2026-09-28T00:00:00.000Z",
-    "discoveredAt": "2026-10-01T05:38:06.157Z",
-    "status": "accepted_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-10-05",
-    "reviewReason": "自动审核：官方一手信源确认新 Agent 产品或独立入口"
-  },
-  {
-    "id": "new-product-905eef9f",
-    "title": "NVIDIA 发布开源智能体安全平台，提供芯片级持续监控与隔离",
-    "sourceUrl": "https://developer.nvidia.com/blog/nvidia-open-agent-safety-platform-a-reference-for-continuous-in-silicon-agent-monitoring/",
-    "sourceLabel": "NVIDIA Technical Blog：Agentic AI / Generative AI",
-    "sourceType": "media",
-    "publishedAt": "2026-09-27T16:00:00.000Z",
-    "discoveredAt": "2026-10-01T05:38:06.157Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-10-05",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-9a81f40",
-    "title": "Microsoft 发布新版 Copilot，新增 Home、Code 与 Autopilot",
-    "sourceUrl": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot",
-    "sourceLabel": "Microsoft：Official Blog（RSS）",
-    "sourceType": "media",
-    "publishedAt": "2026-09-25T12:03:50.000Z",
-    "discoveredAt": "2026-10-01T05:38:06.157Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-10-05",
-    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
-  },
-  {
-    "id": "new-product-ace36e08",
-    "title": "阿里“Accio”与数贸会联合上线“数贸会agent”，可一键匹配展商 - 搜狐网",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSll1d2dIX3gxVks4Sm9UbjllQlpGbm1nS3J6STJaMklvUHFIX3lyN3duS2xuWnRucUtpSjZHOUI3RmdtajNMbE01djdfTEtCWXJPM3pZWk00MTNlOS0zd1d6N2YzRHNxRV9SSDlKUlBmanRtdVRSV1FCNzRMUkM0X3hnenZyb3l6OV84MA?oc=5",
-    "sourceLabel": "搜狐网",
-    "sourceType": "media",
-    "publishedAt": "2026-09-25T01:11:00.000Z",
-    "discoveredAt": "2026-09-28T08:37:46.395Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-09-28",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-c8455a13",
-    "title": "Google Cloud API Gateway 推出 MCP 支持，可将现有 REST API 直接暴露为智能体工具",
-    "sourceUrl": "https://developers.googleblog.com/turn-your-rest-apis-into-mcp-tools-with-google-cloud-api-gateway",
-    "sourceLabel": "Google Developers Blog（RSS）",
-    "sourceType": "media",
-    "publishedAt": "2026-09-24T17:13:23.694Z",
-    "discoveredAt": "2026-10-01T05:38:06.157Z",
-    "status": "accepted_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 6,
-    "reviewedAt": "2026-10-05",
-    "reviewReason": "自动审核：官方一手信源确认新 Agent 产品或独立入口"
-  },
-  {
-    "id": "new-product-e9df3223",
-    "title": "Accio与数贸会联合上线“数贸会agent”：超2000家展商轻松逛 - finance.sina.com.cn",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbmozQ3lvdlM1V3NjbjdXUC11QTh3aEhPY3lCeW9VNklYTW5UQl9oTFV4OUt1WTJHMTFRSHBhMGRBcHZrUk1WajVrSlpRSXdWdDkxQ2Y5TzVCREdtdUVXbzFIR1RnQ2lERkNXbVhJc0dNR1hJZVFEU0xYUU01MUtBVDNCVzJZYzFoSlZTSHVkVkMyS2R3RkhTVXdCN1UzaXUyajdtN1ZGVGNDWUpma0FIVmVB?oc=5",
-    "sourceLabel": "finance.sina.com.cn",
-    "sourceType": "media",
-    "publishedAt": "2026-09-24T08:25:32.000Z",
-    "discoveredAt": "2026-10-01T05:37:15.528Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-10-05",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
   }
 ]

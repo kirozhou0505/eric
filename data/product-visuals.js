@@ -6,12 +6,12 @@ window.PRODUCT_VISUALS = {
   },
   "p02-workbuddy": {
     "icon": "assets/product-icons/p02-workbuddy.svg",
-    "source": "https://assets.workbuddy.cn/web/workbuddy/28e4c5b3ac7a200d0c40d1face82fc7798508469/assets/logo.svg",
+    "source": "https://assets.workbuddy.cn/web/workbuddy/5be26cfd913638ae96eb8a40f563b6db02c68f77/assets/logo.svg",
     "status": "collected"
   },
   "p03-ai": {
-    "icon": "assets/product-icons/p03-ai.png",
-    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fwww.stepfun.com%2Fchats%2Fnew&sz=128",
+    "icon": "assets/product-icons/p03-ai.svg",
+    "source": "https://chat.stepfun.com/svg/favicon.svg",
     "status": "collected"
   },
   "p04-minimax-agent-minimax": {
@@ -101,7 +101,7 @@ window.PRODUCT_VISUALS = {
   },
   "p36-2.5": {
     "icon": "assets/product-icons/p36-2.5.ico",
-    "source": "https://www.coze.cn/space-intro/favicon.ico",
+    "source": "https://www.coze.cn/space-intro/favicon-trae-lite.ico",
     "status": "collected"
   },
   "p20-kimi-claw": {
@@ -120,8 +120,8 @@ window.PRODUCT_VISUALS = {
     "status": "collected"
   },
   "p23-stepclaw": {
-    "icon": "assets/product-icons/p23-stepclaw.png",
-    "source": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fwww.stepfun.com%2Fdownload&sz=128",
+    "icon": "assets/product-icons/p23-stepclaw.svg",
+    "source": "https://chat.stepfun.com/svg/favicon.svg",
     "status": "collected"
   },
   "p24-skyclaw": {
@@ -151,7 +151,7 @@ window.PRODUCT_VISUALS = {
   },
   "p28-nemoclaw-nvidia": {
     "icon": "assets/product-icons/p28-nemoclaw-nvidia.svg",
-    "source": "https://docs.nvidia.com/nemoclaw/api/fern-docs/favicon.ico?v=8b20c246ad66",
+    "source": "https://docs.nvidia.com/nemoclaw/api/fern-docs/favicon.ico?v=9ddee76eba86",
     "status": "collected"
   },
   "p37-ai-claw": {
@@ -171,7 +171,7 @@ window.PRODUCT_VISUALS = {
   },
   "p40-loomy": {
     "icon": "assets/product-icons/p40-loomy.ico",
-    "source": "https://loomy.xunfei.cn/favicon.ico",
+    "source": "https://loomy.xunfei.cn/favicon.ico?f43545f21cc1906e",
     "status": "collected"
   },
   "p31-gemini-spark-google": {
@@ -205,8 +205,8 @@ window.PRODUCT_VISUALS = {
     "status": "collected"
   },
   "p42-hermes-agent": {
-    "icon": "assets/product-icons/p42-hermes-agent.ico",
-    "source": "https://hermesagent.com/docs/img/favicon.ico",
+    "icon": "assets/product-icons/p42-hermes-agent.png",
+    "source": "https://hermesagent.com/docs/img/apple-touch-icon.png",
     "status": "collected"
   },
   "p43-kimi-work": {

@@ -740,6 +740,25 @@
     "reviewReason": "自动审核：产品关联度不足，保留候选等待复核，不再直接拒绝"
   },
   {
+    "id": "p12-codex-open-ai-3ef5fb6c",
+    "productSlug": "p12-codex-open-ai",
+    "productName": "Codex桌面版（Open AI）",
+    "title": "DeepSeek 发布 V4.1-Flash-1214，提升 Computer Use 能力 - TradingView",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FZlVMSUV1QmJmcHRPbV8talhUOGxETTUtVWFzZUwyaWVhd1ZTS3VGcWZ6OUlzUDJKYTEzeFBfdG1NaXhBQy0xRFZyTWNyZ3RWZzBUSzkzYmVfdnE5QWszRFh6aXE0Zw?oc=5",
+    "sourceLabel": "TradingView",
+    "sourceType": "media",
+    "publishedAt": "2026-12-14T11:52:20.000Z",
+    "discoveredAt": "2026-12-14T17:14:15.187Z",
+    "score": 6,
+    "reasons": [
+      "关键能力变化 +4",
+      "明确事件词 +2"
+    ],
+    "status": "deferred_auto",
+    "reviewedAt": "2026-12-15",
+    "reviewReason": "自动审核：产品关联度不足，保留候选等待复核，不再直接拒绝"
+  },
+  {
     "id": "p14-qclaw-2e8d1cab",
     "productSlug": "p14-qclaw",
     "productName": "Qclaw（腾讯）",
