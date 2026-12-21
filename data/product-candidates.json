@@ -1,5 +1,82 @@
 [
   {
+    "id": "new-product-9a275037",
+    "title": "谷歌 DeepMind 推出最新 AI 模型 Gemini Helium",
+    "sourceUrl": "https://mp.weixin.qq.com/s/cJj1uslKCtzhOO0WGg79RQ",
+    "sourceLabel": "AI工具集 / 财联社",
+    "sourceType": "media",
+    "discoverySource": "AI工具集",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "discoveredAt": "2026-12-21T08:46:40.764Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-21",
+    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
+  },
+  {
+    "id": "new-product-bfc2817b",
+    "title": "自定义模型接入功能上线：解锁AI工作台的全场景智能应用 - Baidu AI Cloud",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mMExIekk3WUlzRFdON2VGdFlUanV2bXpndmV2MXFVQlA1X0lKV1hBSlcxR3M0cUZwZVdwUUFiYVJrZEpKNTVBakpCTVROUG43NW1sRkhfM185LW8?oc=5",
+    "sourceLabel": "Baidu AI Cloud",
+    "sourceType": "media",
+    "publishedAt": "2026-12-17T15:11:11.000Z",
+    "discoveredAt": "2026-12-21T08:46:13.665Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-21",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-b770bab0",
+    "title": "腾讯混元发布Hy Image3.5：支持Agentic创作的专业图像生成模型-证券之星 - 证券之星",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zTWNkNjNPbk11LUhNOVp1bUxFYl9oV3E5V2EtamRrN3RSaTd5NV9URDQ4bGhUWGQ0N0xPb2NyOWx3Tklhb05IS3hUWWpjMWM4NTBTOTMxc3FvVWp1N3c?oc=5",
+    "sourceLabel": "证券之星",
+    "sourceType": "media",
+    "publishedAt": "2026-12-17T07:32:51.000Z",
+    "discoveredAt": "2026-12-21T08:46:13.665Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-21",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-8d015f4a",
+    "title": "腾讯混元发布Hy Image3.5：支持Agentic创作的专业图像生成模型 - 凤凰网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lV3VtZFZPNnMwTk0tZWJ6U1JUSVo2QmViZXNnU29BVG54WGdHN04xdzVZVkViX1ltemI0ZFhrSDg4NkdlMVdZMkhRczc?oc=5",
+    "sourceLabel": "凤凰网",
+    "sourceType": "media",
+    "publishedAt": "2026-12-17T07:32:51.000Z",
+    "discoveredAt": "2026-12-21T08:46:13.665Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-21",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
     "id": "new-product-b9eadc3e",
     "title": "Anthropic 开放主动式 AI 智能体 Claude Duet",
     "sourceUrl": "https://mp.weixin.qq.com/s/N9AV_4aEqOAaxGhzwdfnsQ",
@@ -1896,84 +1973,5 @@
     "score": 6,
     "reviewedAt": "2026-10-05",
     "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-162903d",
-    "title": "OpenAI DevDay 2026 发布 GPT-6.1 Sol、常驻智能体 Dots 等 20 余项更新",
-    "sourceUrl": "https://openai.com/index/devday-2026-recap",
-    "sourceLabel": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
-    "sourceType": "media",
-    "publishedAt": "2026-09-29T10:00:00.000Z",
-    "discoveredAt": "2026-10-01T05:38:06.157Z",
-    "status": "accepted_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-10-05",
-    "reviewReason": "自动审核：官方一手信源确认新 Agent 产品或独立入口"
-  },
-  {
-    "id": "new-product-46fac738",
-    "title": "Manus 推出 Manus 2.0 和个人 Agent 应用 Cue",
-    "sourceUrl": "https://mp.weixin.qq.com/s/18cIG3kJNLNgR4Gv5tdNgA",
-    "sourceLabel": "AI工具集 / APPSO",
-    "sourceType": "media",
-    "discoverySource": "AI工具集",
-    "publishedAt": "2026-09-29T00:00:00.000Z",
-    "discoveredAt": "2026-10-01T05:38:18.538Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-10-05",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-340be46e",
-    "title": "视频化身、系统级代控与眼镜接入，Meta 全新 AI 智能体 Muse 开启内测",
-    "sourceUrl": "https://news.aibase.com/zh/news/31360",
-    "sourceLabel": "AIbase基地",
-    "sourceType": "media",
-    "discoverySource": "AIBase",
-    "publishedAt": "2026-09-28T01:00:05.000Z",
-    "discoveredAt": "2026-09-28T08:40:51.039Z",
-    "status": "accepted_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 5,
-    "reviewedAt": "2026-09-28",
-    "reviewReason": "自动审核：可信媒体确认，且新产品与重大变化信号明确"
-  },
-  {
-    "id": "new-product-3609a8fd",
-    "title": "OpenAI或将推出代号「O」的常驻智能助手，预计9月29日正式发布",
-    "sourceUrl": "https://news.aibase.com/zh/news/31358",
-    "sourceLabel": "AIbase基地",
-    "sourceType": "media",
-    "discoverySource": "AIBase",
-    "publishedAt": "2026-09-28T00:48:06.000Z",
-    "discoveredAt": "2026-09-28T08:40:51.039Z",
-    "status": "rejected_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 8,
-    "reviewedAt": "2026-09-28",
-    "reviewReason": "自动审核：属于传闻、资本噪音、榜单政策或非产品事件"
   }
 ]

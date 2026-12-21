@@ -6,7 +6,7 @@ window.PRODUCT_VISUALS = {
   },
   "p02-workbuddy": {
     "icon": "assets/product-icons/p02-workbuddy.svg",
-    "source": "https://assets.workbuddy.cn/web/workbuddy/5be26cfd913638ae96eb8a40f563b6db02c68f77/assets/logo.svg",
+    "source": "https://assets.workbuddy.cn/web/workbuddy/7071fd0eac114633426ae85b231d4cb923ebc049/assets/logo.svg",
     "status": "collected"
   },
   "p03-ai": {
@@ -151,7 +151,7 @@ window.PRODUCT_VISUALS = {
   },
   "p28-nemoclaw-nvidia": {
     "icon": "assets/product-icons/p28-nemoclaw-nvidia.svg",
-    "source": "https://docs.nvidia.com/nemoclaw/api/fern-docs/favicon.ico?v=9ddee76eba86",
+    "source": "https://docs.nvidia.com/nemoclaw/api/fern-docs/favicon.ico?v=8b20c246ad66",
     "status": "collected"
   },
   "p37-ai-claw": {
@@ -215,8 +215,8 @@ window.PRODUCT_VISUALS = {
     "status": "collected"
   },
   "p44-openclaw": {
-    "icon": "assets/product-icons/p44-openclaw.ico",
-    "source": "https://x.com/favicon.ico",
+    "icon": "assets/product-icons/p44-openclaw.png",
+    "source": "https://x.com/apple-touch-icon.png",
     "status": "collected"
   },
   "p45-qoder-cloud-agents": {
