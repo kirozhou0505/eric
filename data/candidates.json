@@ -740,6 +740,45 @@
     "reviewReason": "自动审核：产品关联度不足，保留候选等待复核，不再直接拒绝"
   },
   {
+    "id": "p02-workbuddy-93a261cb",
+    "productSlug": "p02-workbuddy",
+    "productName": "WorkBuddy（腾讯）",
+    "title": "WorkBuddy Code 正式上线微信小程序",
+    "sourceUrl": "https://mp.weixin.qq.com/s/oUOzzUBGKv9HTqOzSaasXA",
+    "sourceLabel": "AI工具集 / 腾讯WorkBuddy Code",
+    "sourceType": "media",
+    "discoverySource": "AI工具集",
+    "publishedAt": "2026-12-28T00:00:00.000Z",
+    "discoveredAt": "2026-12-28T09:41:55.860Z",
+    "score": 6,
+    "reasons": [
+      "关键能力变化 +4",
+      "明确事件词 +2"
+    ],
+    "status": "accepted_auto",
+    "reviewedAt": "2026-12-28",
+    "reviewReason": "自动审核：可信媒体、产品关联明确且属于重大变化"
+  },
+  {
+    "id": "p12-codex-open-ai-7985d2ee",
+    "productSlug": "p12-codex-open-ai",
+    "productName": "Codex桌面版（Open AI）",
+    "title": "MateOne v0.3.0 发布：13MB 开源多智能体工作台，免命令行一键运行、统一纳管 30 款… - OSCHINA",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tSUZ2QURzVEJLV1Qxa3BjcnN0dlc3SEdRM2R1SVpYSHJObmI2a2V2LWRTYTVOVXkwY1J2aVJxclVXVHBzYVBYR3YwNklmRkVjU0Q1MnNEdi1pUHlzaWdDR2tMcGRtNm45Ync?oc=5",
+    "sourceLabel": "OSCHINA",
+    "sourceType": "media",
+    "publishedAt": "2026-12-26T08:00:00.000Z",
+    "discoveredAt": "2026-12-28T09:41:27.217Z",
+    "score": 6,
+    "reasons": [
+      "关键能力变化 +4",
+      "明确事件词 +2"
+    ],
+    "status": "deferred_auto",
+    "reviewedAt": "2026-12-28",
+    "reviewReason": "自动审核：产品关联度不足，保留候选等待复核，不再直接拒绝"
+  },
+  {
     "id": "p12-codex-open-ai-3ef5fb6c",
     "productSlug": "p12-codex-open-ai",
     "productName": "Codex桌面版（Open AI）",

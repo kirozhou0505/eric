@@ -6,7 +6,7 @@ window.PRODUCT_VISUALS = {
   },
   "p02-workbuddy": {
     "icon": "assets/product-icons/p02-workbuddy.svg",
-    "source": "https://assets.workbuddy.cn/web/workbuddy/7071fd0eac114633426ae85b231d4cb923ebc049/assets/logo.svg",
+    "source": "https://assets.workbuddy.cn/web/workbuddy/7aa8f11df60b0c8d475a90ef75333ca57dc7855f/assets/logo.svg",
     "status": "collected"
   },
   "p03-ai": {
@@ -215,8 +215,8 @@ window.PRODUCT_VISUALS = {
     "status": "collected"
   },
   "p44-openclaw": {
-    "icon": "assets/product-icons/p44-openclaw.png",
-    "source": "https://x.com/apple-touch-icon.png",
+    "icon": "assets/product-icons/p44-openclaw.ico",
+    "source": "https://x.com/favicon.ico",
     "status": "collected"
   },
   "p45-qoder-cloud-agents": {

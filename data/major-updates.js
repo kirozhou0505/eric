@@ -1,5 +1,18 @@
 window.MAJOR_UPDATES = [
   {
+    "id": "2026-12-28-p02-workbuddy-93a261cb",
+    "productSlug": "p02-workbuddy",
+    "date": "2026-12-28",
+    "category": "重大版本",
+    "title": "WorkBuddy Code 正式上线微信小程序",
+    "summary": "WorkBuddy（腾讯） 出现新的关键能力变化、明确事件词。自动审核确认其信源和事件强度达到正式时间线的收录标准。",
+    "impact": "新增关键能力并改变产品使用方式",
+    "sourceUrl": "https://mp.weixin.qq.com/s/oUOzzUBGKv9HTqOzSaasXA",
+    "sourceLabel": "AI工具集 / 腾讯WorkBuddy Code",
+    "verifiedAt": "2026-12-28",
+    "autoReviewed": true
+  },
+  {
     "id": "2026-11-23-p02-workbuddy-e85cbadc",
     "productSlug": "p02-workbuddy",
     "date": "2026-11-23",

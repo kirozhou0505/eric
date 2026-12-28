@@ -1,5 +1,82 @@
 [
   {
+    "id": "new-product-699f2ffd",
+    "title": "MateOne v0.3.0 发布：13MB 开源多智能体工作台，免命令行一键运行、统一纳管 30 款… - OSCHINA",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tSUZ2QURzVEJLV1Qxa3BjcnN0dlc3SEdRM2R1SVpYSHJObmI2a2V2LWRTYTVOVXkwY1J2aVJxclVXVHBzYVBYR3YwNklmRkVjU0Q1MnNEdi1pUHlzaWdDR2tMcGRtNm45Ync?oc=5",
+    "sourceLabel": "OSCHINA",
+    "sourceType": "media",
+    "publishedAt": "2026-12-26T08:00:00.000Z",
+    "discoveredAt": "2026-12-28T09:41:31.281Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-28",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-3ac4f114",
+    "title": "OpenAI 推出实验性大语言模型 EIM-1",
+    "sourceUrl": "https://mp.weixin.qq.com/s/mltEfiIOrr72VMn9nWqXhQ",
+    "sourceLabel": "AI工具集 / 量子位",
+    "sourceType": "media",
+    "discoverySource": "AI工具集",
+    "publishedAt": "2026-12-25T00:00:00.000Z",
+    "discoveredAt": "2026-12-28T09:41:55.861Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-28",
+    "reviewReason": "自动审核：尚未形成明确的新 Agent 产品或独立入口信号"
+  },
+  {
+    "id": "new-product-900d7148",
+    "title": "ChatGPT Mac版上线圣诞彩蛋，AI桌面智能体互动性升级 ｜#AI资讯# #OpenAI# #人机交互# - 搜狐网",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRkRlZFdwWDJRRGkyaWN3LWlIa1FNT1JqU0tqc2MyNXhkc3NsUTliUDRhd0h5WTZoYnJjdlBBbFlFXy1lbHB6N05SRno4QUpkMnpUQ0R0cXdLektUVjZVTGxhWFdsU3ZQQzRrSmVrTHpMOGFELWplUmV1dnhaWnJ3MlZKd2lhSFJZYXR3Nw?oc=5",
+    "sourceLabel": "搜狐网",
+    "sourceType": "media",
+    "publishedAt": "2026-12-23T04:19:42.000Z",
+    "discoveredAt": "2026-12-28T09:41:31.281Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 2,
+    "reviewedAt": "2026-12-28",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
+    "id": "new-product-c01c5a98",
+    "title": "从一句想法到一个网页：用 AI Agent 与 EdgeOne Makers MCP 把「人生复刻」送上线 - 腾讯云",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05RktMNk5RSWg3VmFBVkgwNktkZ1pVVEdCeGE0VUo0ZHpBamdodktLVU5Rc0xSaTZKY0N5RGlfZVlxQUgwbE9tblRWTFBmenE0bHJCOXZQd2phaUpscGpfVw?oc=5",
+    "sourceLabel": "腾讯云",
+    "sourceType": "media",
+    "publishedAt": "2026-12-22T15:30:00.000Z",
+    "discoveredAt": "2026-12-28T09:41:31.281Z",
+    "status": "deferred_auto",
+    "reviewChecklist": [
+      "确认它是独立产品而非普通功能",
+      "确认属于研究范围",
+      "找到官方一手信源",
+      "补充厂商、类型与官网"
+    ],
+    "score": 6,
+    "reviewedAt": "2026-12-28",
+    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
+  },
+  {
     "id": "new-product-9a275037",
     "title": "谷歌 DeepMind 推出最新 AI 模型 Gemini Helium",
     "sourceUrl": "https://mp.weixin.qq.com/s/cJj1uslKCtzhOO0WGg79RQ",
@@ -1893,84 +1970,6 @@
       "补充厂商、类型与官网"
     ],
     "score": 8,
-    "reviewedAt": "2026-10-05",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-3250ac51",
-    "title": "腾讯入局Personal Agent赛道:代号\"Handy Bot\"，已在微信低调内测",
-    "sourceUrl": "https://news.aibase.com/zh/news/31426",
-    "sourceLabel": "AIbase基地",
-    "sourceType": "media",
-    "discoverySource": "AIBase",
-    "publishedAt": "2026-09-30T01:29:38.000Z",
-    "discoveredAt": "2026-10-01T05:38:18.530Z",
-    "status": "accepted_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 5,
-    "reviewedAt": "2026-10-05",
-    "reviewReason": "自动审核：可信媒体确认，且新产品与重大变化信号明确"
-  },
-  {
-    "id": "new-product-b537357a",
-    "title": "OpenAI推出新一代主力模型 GPT-6.1 Sol 和常驻型 Agent「Dots」",
-    "sourceUrl": "https://mp.weixin.qq.com/s/ZkiIqn6wYc9r3q-PufwwpQ",
-    "sourceLabel": "AI工具集 / 量子位",
-    "sourceType": "media",
-    "discoverySource": "AI工具集",
-    "publishedAt": "2026-09-30T00:00:00.000Z",
-    "discoveredAt": "2026-10-01T05:38:18.538Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-10-05",
-    "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
-  },
-  {
-    "id": "new-product-19f82769",
-    "title": "OpenAI 发布常驻智能体 dots，由 GPT-6 Astra 驱动",
-    "sourceUrl": "https://openai.com/index/introducing-dots/",
-    "sourceLabel": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
-    "sourceType": "media",
-    "publishedAt": "2026-09-29T17:36:13.593Z",
-    "discoveredAt": "2026-10-01T05:38:06.157Z",
-    "status": "accepted_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 2,
-    "reviewedAt": "2026-10-05",
-    "reviewReason": "自动审核：官方一手信源确认新 Agent 产品或独立入口"
-  },
-  {
-    "id": "new-product-e9b8473c",
-    "title": "OpenAI 推出新版 Codex Cloud，Agents API 开放预览并支持 computer use",
-    "sourceUrl": "https://x.com/thsottiaux/status/2104987594719461796",
-    "sourceLabel": "X：Tibo (@thsottiaux)",
-    "sourceType": "media",
-    "publishedAt": "2026-09-29T17:32:06.000Z",
-    "discoveredAt": "2026-10-01T05:38:06.157Z",
-    "status": "deferred_auto",
-    "reviewChecklist": [
-      "确认它是独立产品而非普通功能",
-      "确认属于研究范围",
-      "找到官方一手信源",
-      "补充厂商、类型与官网"
-    ],
-    "score": 6,
     "reviewedAt": "2026-10-05",
     "reviewReason": "自动审核：产品信号明确，但仍需补充一手或可信媒体信源"
   }
